@@ -19,7 +19,7 @@
 
 }
 .hero{
-    background-image:url(../project-1/assects.1/home-bg.jpg);
+    background-image:url(./assects.1/home-bg.jpg);
     height: 1100px;
     position: relative;
     justify-content: center;
@@ -200,7 +200,7 @@ button{
 }
 
  .director {
-    background: url("../project-1/assects.1/about-bg.jpg");
+    background: url("./assects.1/about-bg.jpg");
     background-size: cover;
     height: 100vh;
     display: flex;
